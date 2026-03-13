@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UI Assignment</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: row;
+            background-color: #f5f0f0;
+        }
+        .sidebar {
+            background-color: black;
+            color: white; 
+            width: 250px;
+            min-height: 100vh;
+            padding: 20px;
+
+            box-sizing: border-box;
+        }
+        .profile {
+            height: 100%;
+            display: flex;
+
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+        .brand span:first-child {
+            color: lightgreen;
+            font-weight: bold;
+            display: block;
+        }
+        .nav-section {
+            margin-top: 20px;
+        }
+        .nav-item {
+            display: block;
+            margin: 10px 0;
+            padding-left: 10px;
+            color: #ccc;
+        }
+        .user {
+            text-align: right;
+        }
+        .admin-tag {
+            font-size: 0.8rem;
+            color: #888;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box; 
+            }
+    </style>
+</head>
+<body >
+    <!-- sidebar  -->
+    <div class="sidebar">
+        <!-- side bar  -->
+        <div class="profile">
+            <!-- navbar  Section -->
+            <div>
+                <div class="brand" style="padding-bottom: 20px;">
+                    <div style=" display: flex; flex-direction: row;">
+                        <div style="height: 30px; width: 30px ; background-color:rgb(21, 143, 21); border-radius: 30% ; "></div>
+                        <div  style="padding-left: 20px; display: flex; align-items: center;">  APEX</div>
+                    </div>
+                    <sub style="padding-left: 10px; padding-top: 10px;">Dashboard</span>
+                </div>
+                <hr style="border: 0.5px solid #333; margin: 15px 0; width: 200px;">
+                
+                <div class="nav-section">
+                    <sup>Overview</span>
+                    <div class="nav-item"> <a href="/HTML/dashboard.html"> <button>Dashboard</button> </a></div>
+                    <!-- <div class="nav-item"><button>Orders </button>  <strong style="padding-left: 30px;">12 </span></div> -->
+                </div>
+            </div>
+
+            <!--   name -->
+            <div class="user" style=" display: flex; flex-direction: row;">
+                <div>
+                     <span style="height: 400px; margin: 10px ;width: 100px;  border-radius: 50%; background-color: lightgreen; padding: 10px;">AS</span>
+                </div>
+                <div>
+                    <div>Agiras S.</div>
+                    <div class="admin-tag">Admin</div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+     <!-- body content -->
+        <div class="main-body" style="padding-left: 20px;">
+             
+            <div style="display: flex; width: 1200px;;flex-direction: row; justify-content: space-between; padding-top: 20px; padding-right: 20px;">
+                <span>Search : <input type="text" placeholder="Search Anything..."></span> 
+                <div>
+                     <a href="/HTML/order.html">
+                    <button style="padding: 5px; border-radius: 5px; background-color: rgb(21, 143, 21); border: 1px solid ghostwhite; color: white;;" >+ New Order</button></a>
+                    <span style="height: 400px; margin: 10px ;width: 100px;  border-radius: 50%; background-color: lightgreen; padding: 10px;">AS</span>
+                </div>
+                
+            </div>
+             <hr style="border: 0.5px solid grey; margin: 15px 0; width:100%;">
+
+            
+
+          
+            
+           
+
+           
+
+             <!-- 2nd mid part -->
+             <div style="padding-right: 20px;">
+
+
+                <div>
+                    <span style="font-size: xx-large; font-weight: bolder;">Orders </span>
+                    <p style="color: gray;">Manage and track all  customer order</p>
+                </div>
+
+                <!-- Order table  -->
+               
+                <div>
+
+                     <div style="border: 1px solid #ddd; border-radius: 12px; overflow: hidden;  margin-top: 20px; ">
+                        <table style="width: 100%;  text-align: left; ;;">
+                            <thead style="background-color: #f8f9fa;">
+                            <tr>
+                                 <th style="padding: 12px; border-bottom: 1px solid #ddd;">Order ID</th>
+                                <th style="padding: 12px; border-bottom: 1px  solid #ddd;">Customer </th>
+                               
+                                <th style="  padding: 12px; border-bottom: 1px solid #ddd;">Product</th>
+                                <th style="padding: 12px;  border-bottom: 1px solid #ddd;">Status</th>
+                                <th style="padding: 12px; border-bottom: 1px solid #ddd;">Date</th>
+                                <th style="padding: 12px; border-bottom: 1px solid #ddd;">Amount</th>
+                            </tr>
+                            </thead>
+                            <tbody style="background-color:white;">
+
+                            <tr>
+                                
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; color: #666;">#1209</td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; display: flex; align-items: center; gap: 8px;">
+                                <span style="height: 20px; width: 20px; border-radius: 50%; background-color: lightblue; text-align: center; align-items: center;  display: inline-block; align-items: center; text-align: center;">IP</span>
+                                    <span style="align-items: center;">Indra Phand</span>
+                                </td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee;">Pro Dashboard License</td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee;">
+                                <span style="color: #28a745; font-weight: 500;"><span style="background-color: lightgreen; border-radius: 15px; padding: 3px;">Completed</span></span>
+                                </td>
+
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; font-weight: bold;">Feb 14, 2026</td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; font-weight: bold;">$299</td>
+
+                            </tr>
+
+                              <tr>
+                                
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; color: #666;">#1209</td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; display: flex; align-items: center; gap: 8px;">
+                                <span style="height: 20px; width: 20px; border-radius: 50%; background-color: lightgreen;  display: inline-block; align-items: center; text-align: center;">IP</span>
+                                Indra Phand
+                                </td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee;">Pro Dashboard License</td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee;">
+                                <span style="color: #28a745; font-weight: 500;"><span style="background-color: lightgreen; border-radius: 15px; padding: 3px;">Completed</span></span>
+                                </td>
+
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; font-weight: bold;">Feb 14, 2026</td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; font-weight: bold;">$299</td>
+
+                            </tr>
+
+                             <tr>
+                                
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; color: #666;">#1209</td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; display: flex; align-items: center; gap: 8px;">
+                                <span style="height: 20px; width: 20px; border-radius: 50%; background-color: lightgreen;  display: inline-block; align-items: center; text-align: center;">IP</span>
+                                Indra Phand
+                                </td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee;">Pro Dashboard License</td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee;">
+                                <span style="color: #28a745; font-weight: 500;"><span style="background-color: lightgreen; border-radius: 15px; padding: 3px;">Completed</span></span>
+                                </td>
+
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; font-weight: bold;">Feb 14, 2026</td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; font-weight: bold;">$299</td>
+
+                            </tr>
+
+                             <tr>
+                                
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; color: #666;">#1209</td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; display: flex; align-items: center; gap: 8px;">
+                                <span style="height: 20px; width: 20px; border-radius: 50%; background-color: lightgreen;  display: inline-block; align-items: center; text-align: center;">IP</span>
+                                Indra Phand
+                                </td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee;">Pro Dashboard License</td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee;">
+                                <span style="color: #28a745; font-weight: 500;"><span style="background-color: lightgreen; border-radius: 15px; padding: 3px;">Completed</span></span>
+                                </td>
+
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; font-weight: bold;">Feb 14, 2026</td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; font-weight: bold;">$299</td>
+
+                            </tr>
+
+                              <tr>
+                                
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; color: #666;">#1209</td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; display: flex; align-items: center; gap: 8px;">
+                                <span style="height: 20px; width: 20px; border-radius: 50%; background-color: lightgreen;  display: inline-block; align-items: center; text-align: center;">IP</span>
+                                Indra Phand
+                                </td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee;">Pro Dashboard License</td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee;">
+                                <span style="color: #28a745; font-weight: 500;"><span style=" color: white; background-color: orange; border-radius: 15px; padding: 3px;">Pending</span></span>
+                                </td>
+
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; font-weight: bold;">Feb 14, 2026</td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; font-weight: bold;">$299</td>
+
+                            </tr>
+
+                             <tr>
+                                
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; color: #666;">#1209</td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; display: flex; align-items: center; gap: 8px;">
+                                <span style="height: 20px; width: 20px; border-radius: 50%; background-color: lightgreen;  display: inline-block; align-items: center; text-align: center;">IP</span>
+                                Indra Phand
+                                </td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee;">Pro Dashboard License</td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee;">
+                                <span style="color: #28a745; font-weight: 500;"><span style=" color: white; background-color: red; border-radius: 15px; padding: 3px;">cancelled</span></span>
+                                </td>
+
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; font-weight: bold;">Feb 14, 2026</td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; font-weight: bold;">$299</td>
+
+                            </tr>
+
+                            </tbody>
+                        </table>
+
+
+                    </div>
+
+                </div>
+
+             </div>
+
+         </div>
+
+
+
+    </div>
+</body>
+</html>

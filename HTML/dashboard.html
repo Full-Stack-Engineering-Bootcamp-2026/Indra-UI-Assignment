@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UI Assignment</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: row;
+            background-color: #f5f0f0;
+            overflow: hidden;
+
+        }
+        .sidebar {
+            background-color: black;
+            color: white; 
+            width: 250px;
+            min-height: 100vh;
+            padding: 20px;
+
+            box-sizing: border-box;
+        }
+        .profile {
+            height: 100%;
+            display: flex;
+
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+        .brand span:first-child {
+            color: lightgreen;
+            font-weight: bold;
+            display: block;
+        }
+        .nav-section {
+            margin-top: 20px;
+        }
+        .nav-item {
+            display: block;
+            margin: 10px 0;
+            padding-left: 10px;
+            color: #ccc;
+        }
+        .user {
+            text-align: right;
+        }
+        .admin-tag {
+            font-size: 0.8rem;
+            color: #888;
+        }
+    </style>
+</head>
+<body >
+    <!-- sidebar  -->
+    <div class="sidebar">
+        <!-- side bar  -->
+        <div class="profile">
+            <!-- navbar  Section -->
+            <div>
+                <div class="brand" style="padding-bottom: 20px;">
+                    <div style=" display: flex; flex-direction: row;">
+                        <div style="height: 30px; width: 30px ; background-color:rgb(21, 143, 21);; border-radius: 30% ; "></div>
+                        <div  style="padding-left: 20px; display: flex; align-items: center;">  APEX</div>
+                    </div>
+                    <sub style="padding-left: 10px; padding-top: 10px;">Dashboard</span>
+                </div>
+                <hr style="border: 0.5px solid #333; margin: 15px 0; width: 200px;">
+                
+                <div class="nav-section">
+                    <sup>Overview</span>
+                        
+                    <div class="nav-item"><button>Dashboard</button> </div>
+                    <div class="nav-item"> <a href="/HTML/allorders.html"><button> orders</button></a>  12</div>
+                    <!-- <div class="nav-item"> <a href="/HTML/order.html"><button  >Orders </button>    </a> </span> -->
+                    </div>
+                </div>
+            </div>
+
+            <!--   name -->
+           <div class="user" style=" display: flex; flex-direction: row;">
+                <div>
+                     <span style="height: 40px; margin: 10px ;width: 100px;  border-radius: 50%; background-color: lightgreen; padding: 10px;">AS</span>
+                </div>
+                <div >
+                    <div>Agiras S.</div>
+                    <div class="admin-tag">Admin</div>
+                </div>
+
+            </div>
+        </div>
+
+    
+
+     <!-- body content -->
+        <div class="main-body" style="padding-left: 20px; ;">
+             
+           <div style="display: flex; width: 1200px;;flex-direction: row; justify-content: space-between; padding-top: 20px; padding-right: 20px; ">
+                <span>Search : <input type="text" placeholder="Search Anything..."></span> 
+                <div>
+                    <a href="/HTML/order.html">
+                    <button style="padding: 5px; border-radius: 5px; background-color: rgb(21, 143, 21); border: 1px solid ghostwhite; color: white;;" >+ New Order</button></a>
+                    <span style="height: 400px; margin: 10px ;width: 100px;  border-radius: 50%; background-color: lightgreen; padding: 10px;">AS</span>
+                </div>
+                
+            </div>
+             <hr style="border: 0.5px solid grey; margin: 15px 0; width:100%;">
+
+            
+
+            <div>
+                <h3 style="font-weight: 900; margin: 10px; ">Dashboard</h3>
+                <sub style="padding-left: 10px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium magnam pariatur qui nisi beatae quibusdam magni. </span>
+            </div>
+            
+           
+
+            <!-- cards  -->
+            <div style="display: flex; flex-direction: row; gap: 10px; padding:20px ;">
+
+                <!-- first card -->
+        
+                <div style="height: 160px; width: 280px; background-color: #ffffff; border: 1px solid #f0f0f0;  border-radius: 20px; display: flex; align-items: center;">
+                    <div style="display: flex; flex-direction: column; padding-left: 30px;">
+                    
+                        <span style="color: #64748b; font-size: 14px; font-weight: 500; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.5px;">
+                            Total Revenue
+                        </span>
+                    
+                        <span style="font-weight: 800; font-size: 32px; color: #1e293b; margin-bottom: 12px;">
+                            $48,295
+                        </span>
+        
+                        <div style="font-size: 14px; color: #94a3b8;">
+                            <span style="color: #10b981; font-weight: 600; background-color: #ecfdf5; padding: 2px 8px;  margin-right: 4px;">
+                                +12.95%
+                            </span> 
+                            vs last month
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- 2 card -->
+                 <div style="height: 160px; width: 280px; background-color: white; border: 1px solid #f0f0f0;  border-radius: 20px; display: flex; align-items: center;">
+                    <div style="display: flex; flex-direction: column; padding-left: 30px;">
+                    
+                        <span style="color: #64748b; font-size: 14px; font-weight: 500; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.5px;">
+                            Total Revenue
+                        </span>
+                    
+                        <span style="font-weight: 800; font-size: 32px; color: #1e293b; margin-bottom: 12px;">
+                            $48,295
+                        </span>
+        
+                        <div style="font-size: 14px; color: #94a3b8;">
+                            <span style="color: #10b981; font-weight: 600; background-color: white; padding: 2px 8px;  margin-right: 4px;">
+                                +12.95%
+                            </span> 
+                            vs last month
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- 3 card -->
+
+                 <div style="height: 160px; width: 280px; background-color: white; border: 1px solid white;  border-radius: 20px;  display: flex; align-items: center;">
+                    <div style="display: flex; flex-direction: column; padding-left: 30px;">
+                    
+                        <span style="color: #64748b; font-size: 14px; font-weight: 500; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.5px;">
+                            Total Revenue
+                        </span>
+                    
+                        <span style="font-weight: 800; font-size: 32px; color: #1e293b; margin-bottom: 12px;">
+                            $48,295
+                        </span>
+        
+                        <div style="font-size: 14px; color: #94a3b8;">
+                            <span style="color: #10b981; font-weight: 600; background-color: #ecfdf5; padding: 2px 8px;  margin-right: 4px;">
+                                +12.95%
+                            </span> 
+                            vs last month
+                        </div>
+                    </div>
+
+                </div>
+                <!-- 4 card -->
+                 <div style="height: 160px; width: 280px; background-color: white; border: 1px solid white;  border-radius: 20px;  display: flex; align-items: center;">
+                    <div style="display: flex; flex-direction: column; padding-left: 30px;">
+                    
+                        <span style="color: #64748b; font-size: 14px; font-weight: 500; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.5px;">
+                            Total Revenue
+                        </span>
+                    
+                        <span style="font-weight: 800; font-size: 32px; color: #1e293b; margin-bottom: 12px;">
+                            $48,295
+                        </span>
+        
+                        <div style="font-size: 14px; color: #94a3b8;">
+                            <span style="color: #10b981; font-weight: 600; background-color: #ecfdf5; padding: 2px 8px;  margin-right: 4px;">
+                                +12.95%
+                            </span> 
+                            vs last month
+                        </div>
+                    </div>
+
+                </div>
+ 
+               
+             </div>
+
+             <!-- 2nd mid part -->
+             <div style="display: flex; flex-direction: row; gap: 20px; ;">
+
+                <!-- Recent orders -->
+                <div style="background-color: white; padding-left: 5px; padding-top: 7px; border-radius: 15px; width: 750px;">
+
+                    <span style="font-size: x-large;">Recent Orders</span>
+                    <p style="color: grey;">Last transaction from your store</p>
+
+                    <div style="border: 1px solid #ddd; border-radius: 12px; overflow: hidden; font-family: sans-serif; ">
+                        <table style="width: 100%;  text-align: left;">
+                            <thead style="background-color: #f8f9fa;">
+                            <tr>
+                                <th style="padding: 12px; border-bottom: 1px  solid #ddd;">Customer Name</th>
+                                <th style="padding: 12px; border-bottom: 1px solid #ddd;">Order ID</th>
+                                <th style="  padding: 12px; border-bottom: 1px solid #ddd;">Product</th>
+                                <th style="padding: 12px;  border-bottom: 1px solid #ddd;">Status</th>
+                                <th style="padding: 12px; border-bottom: 1px solid #ddd;">Amount</th>
+                            </tr>
+                            </thead>
+                            <tbody>
+
+                            <tr>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; display: flex; align-items: center; gap: 8px;">
+                                <span style="height: 20px; width: 20px; border-radius: 50%; background-color: #add8e6; display: inline-block; align-items: center; text-align: center;">IP</span>
+                                Indra Phand
+                                </td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; color: #666;">#1209</td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee;">Pro Dashboard License</td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee;">
+                                <span style="color: #28a745; font-weight: 500;">Completed</span>
+                                </td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; font-weight: bold;">$299</td>
+                            </tr>
+
+                            <tr>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; display: flex; align-items: center; gap: 8px;">
+                                <span style="height: 20px; width: 20px; border-radius: 50%; background-color: #add8e6; display: inline-block; align-items: center; text-align: center;">IP</span>
+                                Indra Phand
+                                </td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; color: #666;">#1209</td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee;">Pro Dashboard License</td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee;">
+                                <span style="color: #28a745; font-weight: 500;">Completed</span>
+                                </td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; font-weight: bold;">$299</td>
+                            </tr>
+
+                            <tr>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; display: flex; align-items: center; gap: 8px;">
+                                <span style="height: 20px; width: 20px; border-radius: 50%; background-color: #add8e6; display: inline-block; align-items: center; text-align: center;">IP</span>
+                                Indra Phand
+                                </td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; color: #666;">#1209</td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee;">Pro Dashboard License</td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee;">
+                                <span style="color: #28a745; font-weight: 500;">Completed</span>
+                                </td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; font-weight: bold;">$299</td>
+                            </tr>
+
+                            <tr>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; display: flex; align-items: center; gap: 8px;">
+                                <span style="height: 20px; width: 20px; border-radius: 50%; background-color: #add8e6; display: inline-block; align-items: center; text-align: center;">IP</span>
+                                Indra Phand
+                                </td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; color: #666;">#1209</td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee;">Pro Dashboard License</td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee;">
+                                <span style="color: #28a745; font-weight: 500;">Completed</span>
+                                </td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; font-weight: bold;">$299</td>
+                            </tr>
+
+                            <tr>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; display: flex; align-items: center; gap: 8px;">
+                                <span style="height: 20px; width: 20px; border-radius: 50%; background-color: #add8e6; display: inline-block; align-items: center; text-align: center;">IP</span>
+                                Indra Phand
+                                </td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; color: #666;">#1209</td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee;">Pro Dashboard License</td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee;">
+                                <span style="color: #28a745; font-weight: 500;">Completed</span>
+                                </td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; font-weight: bold;">$299</td>
+                            </tr>
+
+                            <tr>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; display: flex; align-items: center; gap: 8px;">
+                                <span style="height: 20px; width: 20px; border-radius: 50%; background-color: #add8e6; display: inline-block; align-items: center; text-align: center;">IP</span>
+                                Indra Phand
+                                </td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; color: #666;">#1209</td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee;">Pro Dashboard License</td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee;">
+                                <span style="color: #28a745; font-weight: 500;">Completed</span>
+                                </td>
+                                <td style="padding: 12px; border-bottom: 1px solid #eee; font-weight: bold;">$299</td>
+                            </tr>
+
+                            </tbody>
+                        </table>
+
+
+                    </div>
+
+
+
+                </div>
+
+                <!-- Recent Activity -->
+                <div  style="background-color: white; padding-left: 5px; padding-top: 7px; border-radius: 15px; width: 377px; padding-left: 20px; padding: 10px;">
+
+                     <span style="font-size: x-large;">Recent Activity</span>
+                    <p style="color: grey;">Last transaction from your store</p>
+
+
+                    <div>
+
+                         <div style="display: flex;  align-items: center; gap: 12px; padding: 10px;    border: 1px solid grey; border-radius: 5px; margin-bottom: 7px;">
+                      
+                        <div style="height: 32px; width: 32px; border-radius: 20%; background: lightsalmon; "></div>
+                        
+                        
+                        <div style="display: flex; flex-direction: column; gap: 2px;">
+                            <span style="font-weight: 600; font-size: 14px;">New Orders Placed</span>
+                            <span style="color: grey; font-size: 12px;">Last transaction from your store</span>
+                            <span style="color: grey; font-size: 11px;">2 min ago</span>
+                        </div>
+                        </div>
+
+                       
+                       <div style="display: flex; align-items: center; gap: 12px; padding: 10px;    border: 1px solid grey; border-radius: 5px; margin-bottom: 7px;">
+                      
+                            <div style="height: 32px; width: 32px; border-radius: 20%; background: lightsalmon; "></div>
+                            
+                            
+                            <div style="display: flex; flex-direction: column; gap: 2px;">
+                                <span style="font-weight: 600; font-size: 14px;">New Orders Placed</span>
+                                <span style="color: grey; font-size: 12px;">Last transaction from your store</span>
+                                <span style="color: grey; font-size: 11px;">2 min ago</span>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; align-items: center; gap: 12px; padding: 10px;    border: 1px solid grey; border-radius: 5px; margin-bottom: 7px;">
+                      
+                                <div style="height: 32px; width: 32px; border-radius: 20%; background: lightsalmon; "></div>
+                                
+                                
+                                <div style="display: flex; flex-direction: column; gap: 2px;">
+                                    <span style="font-weight: 600; font-size: 14px;">New Orders Placed</span>
+                                    <span style="color: grey; font-size: 12px;">Last transaction from your store</span>
+                                    <span style="color: grey; font-size: 11px;">2 min ago</span>
+                                </div>
+                        </div>
+
+                        <div style="display: flex; align-items: center; gap: 12px; padding: 10px;    border: 1px solid grey; border-radius: 5px; margin-bottom: 7px;">
+                        
+                            <div style="height: 32px; width: 32px; border-radius: 20%; background: lightsalmon; "></div>
+                            
+                            
+                            <div style="display: flex; flex-direction: column; gap: 2px;">
+                                <span style="font-weight: 600; font-size: 14px;">New Orders Placed</span>
+                                <span style="color: grey; font-size: 12px;">Last transaction from your store</span>
+                                <span style="color: grey; font-size: 11px;">2 min ago</span>
+                            </div>
+                        </div>
+
+                       
+
+                    </div>
+                    
+                    
+                </div>
+
+             </div>
+
+         </div>
+
+
+
+    </div>
+</body>
+</html>

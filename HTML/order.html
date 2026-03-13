@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UI Assignment</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: row;
+            background-color: #f5f0f0;
+            
+        }
+        .sidebar {
+            background-color: black;
+            color: white; 
+            width: 250px;
+            min-height: 100vh;
+            padding: 20px;
+
+            box-sizing: border-box;
+        }
+        .profile {
+            height: 100%;
+            display: flex;
+
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+        .brand span:first-child {
+            color: lightgreen;
+            font-weight: bold;
+            display: block;
+        }
+        .nav-section {
+            margin-top: 20px;
+        }
+        .nav-item {
+            display: block;
+            margin: 10px 0;
+            padding-left: 10px;
+            color: #ccc;
+        }
+        .user {
+            text-align: right;
+        }
+        .admin-tag {
+            font-size: 0.8rem;
+            color: #888;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box; 
+            }
+    </style>
+</head>
+<body >
+    <!-- sidebar  -->
+    <div class="sidebar">
+        <!-- side bar  -->
+        <div class="profile">
+            <!-- navbar  Section -->
+            <div>
+                <div class="brand" style="padding-bottom: 20px;">
+                    <div style=" display: flex; flex-direction: row;">
+                        <div style="height: 30px; width: 30px ; background-color:rgb(21, 143, 21); border-radius: 30% ; "></div>
+                        <div  style="padding-left: 20px; display: flex; align-items: center;">  APEX</div>
+                    </div>
+                    <sub style="padding-left: 10px; padding-top: 10px;">Dashboard</span>
+                </div>
+                <hr style="border: 0.5px solid #333; margin: 15px 0; width: 200px;">
+                
+                <div class="nav-section">
+                    <sup>Overview</span>
+                    <div class="nav-item"> <a href="/HTML/dashboard.html"> <button>Dashboard</button> </a></div>
+                    <!-- <div class="nav-item"><button>Orders </button>  <strong style="padding-left: 30px;">12 </span></div> -->
+                </div>
+            </div>
+
+            <!--   name -->
+            <div class="user" style=" display: flex; flex-direction: row;">
+                <div>
+                     <span style="height: 400px; margin: 10px ;width: 100px;  border-radius: 50%; background-color: lightgreen; padding: 10px;">AS</span>
+                </div>
+                <div>
+                    <div>Agiras S.</div>
+                    <div class="admin-tag">Admin</div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+     <!-- body content -->
+        <div class="main-body" style="padding-left: 20px; ">
+             
+            <div style="display: flex; width: 1200px;;flex-direction: row; justify-content: space-between; padding-top: 20px; padding-right: 20px;">
+                <span>Search : <input type="text" placeholder="Search Anything..."></span> 
+                <div>
+                    <button style="padding: 5px; border-radius: 5px; background-color: rgb(21, 143, 21); border: 1px solid ghostwhite; color: white;;" >+ New Order</button>
+                    <span style="height: 400px; margin: 10px ;width: 100px;  border-radius: 50%; background-color: lightgreen; padding: 10px;">AS</span>
+                </div>
+                
+            </div>
+             <hr style="border: 0.5px solid grey; margin: 15px 0; width:100%;">
+
+            
+
+          
+            
+           
+
+           
+
+             <!-- 2nd mid part -->
+             <div >
+
+
+                <div>
+                    <span style="font-size: xx-large; font-weight: bolder;">New Order </span>
+                    <p style="color: gray;">Create a new customer order</p>
+                </div>
+
+                <!-- Form  -->
+                <div style="padding-top: 20px; width: 650px; margin-top: 30px; border: 1px solid grey; border-radius: 15px; background-color: white; padding: 20px;">
+                    <div style="padding-bottom: 30px;">
+                        <span style="font-size: xx-large;">Order Details</span>
+                        <p style="color: gray;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur voluptat.</p>
+                     </div>
+                    <div style="display: flex; flex-direction: column; gap: 4px; padding-bottom: 20px;">
+                        <label for="">Customer Name</label>
+                        <input type="text" style="height: 30px; border-radius: 10px" placeholder="  e.g. Indra Phand">
+                    </div>
+                     <div style="display: flex; flex-direction: column; gap: 4px; padding-bottom: 20px;">
+                        <label for="">Customer Email</label>
+                        <input type="email" style="height: 30px; border-radius: 10px" placeholder="  e.g. indraphand@gmail.com">
+                    </div>
+
+                     <div style="display: flex; flex-direction: column; gap: 4px; padding-bottom: 20px;">
+                        <label for="">Product Name</label>
+                        <input type="text" style="height: 30px; border-radius: 10px" placeholder="  e.g. Pro dashboard Liscene">
+                    </div>
+
+                     <div style="display: flex; flex-direction: column; gap: 4px; padding-bottom: 20px;">
+                        <label for="">Amount Name</label>
+                        <input type="text" style="height: 30px; border-radius: 10px" placeholder="  0.00">
+                    </div>
+
+                     <div style="display: flex; flex-direction: column; gap: 4px; padding-bottom: 20px;">
+                        <label for="">Status </label>
+                        <input type="text" style="height: 30px; border-radius: 10px" placeholder="  Pending">
+                    </div>
+
+
+                   <div>
+                     <button style="align-items: center; text-align: center; border: 1px solid grey; background-color:rgb(16, 179, 16); padding: 10px;   border-radius: 10px; color: white;">Create Order </button>
+                     <button style="align-items: center; text-align: center;border: 1px solid grey;  background-color: azure; padding: 10px;   border-radius: 10px; width: 90px; color: black;">Cancel </button>
+                  
+                    </div> 
+                </div>
+               
+
+             </div>
+
+         </div>
+
+
+
+    </div>
+</body>
+</html>
